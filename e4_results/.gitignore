@@ -1,0 +1,4 @@
+# Per-task recovery files are consolidated into search_results.json and ledidi_runs.json.
+searches/
+ledidi_runs/
+*.tmp

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "n_queries": 30,
+  "e4_searches": 1170,
+  "ledidi_restarts": 120,
+  "source_hashes": "unchanged",
+  "checks": [
+    "E3 query identity and predictions",
+    "DeepLIFT completeness",
+    "1170 unique search conditions",
+    "every frozen-position constraint",
+    "saved target probabilities",
+    "unique-valid counts",
+    "Ledidi source and transfer predictions",
+    "matched random overlap",
+    "overlap recomputed against the source E3 edits",
+    "exhaustive top-5 consistency",
+    "independent uncached gradient and Ledidi reruns reproduced candidates"
+  ]
+}

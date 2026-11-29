@@ -1,0 +1,21 @@
+Randomly selected E3 query: test_index=969; positions are zero-based.
+restart=0, p1=0.9896, p2=0.9907, edits=7, new motif=True, duplicate=False
+original TGTATATTGCGTTGTACAGATTACATCATAACGAGATGGTCGGATTCACCAATATATCGATTCTATCCAATCGATTAGTTTACATTGCCACAGAAATATAG
+Ledidi   TGTATATTGCGTTGTACAGATTACATCATAAGGAGATGATAAGATTCATCAATATATCGATTATATCTAATCGATTAGTTTACATTGCCACAGAAATATAG
+edits                                   ^      ^ ^^      ^             ^    ^                                 
+new FIMO hit: start=36, strand=+
+restart=1, p1=0.9783, p2=0.9907, edits=4, new motif=True, duplicate=False
+original TGTATATTGCGTTGTACAGATTACATCATAACGAGATGGTCGGATTCACCAATATATCGATTCTATCCAATCGATTAGTTTACATTGCCACAGAAATATAG
+Ledidi   TGTATATTGCGTTGTACAGATTACATCATAACGAGATGATAAGATTCTCCAATATATCGATTCTATCCAATCGATTAGTTTACATTGCCACAGAAATATAG
+edits                                          ^ ^^     ^                                                     
+new FIMO hit: start=36, strand=+
+restart=2, p1=0.9714, p2=0.9916, edits=3, new motif=True, duplicate=False
+original TGTATATTGCGTTGTACAGATTACATCATAACGAGATGGTCGGATTCACCAATATATCGATTCTATCCAATCGATTAGTTTACATTGCCACAGAAATATAG
+Ledidi   TGTATATTGCGTTGTACAGATTACATCATAACGAGATGATAAGATTCACCAATATATCGATTCTATCCAATCGATTAGTTTACATTGCCACAGAAATATAG
+edits                                          ^ ^^                                                           
+new FIMO hit: start=36, strand=+
+restart=3, p1=0.9857, p2=0.9906, edits=4, new motif=True, duplicate=False
+original TGTATATTGCGTTGTACAGATTACATCATAACGAGATGGTCGGATTCACCAATATATCGATTCTATCCAATCGATTAGTTTACATTGCCACAGAAATATAG
+Ledidi   TGTATATTGCGTTGTACAGATTACATCATAAGGAGATGATAAGATTCACCAATATATCGATTCTATCCAATCGATTAGTTTACATTGCCACAGAAATATAG
+edits                                   ^      ^ ^^                                                           
+new FIMO hit: start=36, strand=+

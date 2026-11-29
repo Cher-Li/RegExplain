@@ -1,0 +1,6 @@
+{
+  "original_queries": 30,
+  "originals_with_significant_hit": 0,
+  "threshold": 0.0001,
+  "forward_strand_only": true
+}

@@ -1,0 +1,59 @@
+{
+  "source_commit": "bbeb1863cb6eca629ce84d0b76e850c54fa8d7d9",
+  "seed": 565,
+  "n_queries": 30,
+  "e3_ledidi_counterfactuals_per_query": 4,
+  "e4_counterfactuals_per_query": 1,
+  "window": [
+    30,
+    70
+  ],
+  "rank": "absolute original-input attribution within window",
+  "ISM": "mean original-minus-mutant over 3 substitutions; same as E2",
+  "DeepLIFT": "mean maps over 10 separate dinucleotide shuffles; same as E2",
+  "reference_seed": "565 + test_index",
+  "top_k": [
+    5,
+    10
+  ],
+  "overlap_denominator": "k; exact random expectation d_H / 41",
+  "necessity": "query success with only top-k editable",
+  "sufficiency": "fraction of unrestricted-success queries losing all valid CFs after freezing top-k",
+  "dice": "E4 requests one CF per query/condition (query existence, not E3 diversity); gradient min_iter=100/max_iter=500; genetic maxiterations=100, proximity_weight=0; same budgets in fresh unrestricted controls; other E3 defaults; bounded genetic random initialization fallback (4**5 exhaustive when <=5 mutable, otherwise 8192 draws)",
+  "ledidi": {
+    "version": "2.2.0",
+    "target": 1.0,
+    "output_loss": "BCELoss",
+    "l": 0.01,
+    "batch_size": 8,
+    "max_iter": 1000,
+    "early_stopping_iter": 100,
+    "independent_restarts": 4,
+    "returned": "first candidate from each restart; no validity filtering"
+  },
+  "versions": {
+    "torch": "2.14.1+cpu",
+    "captum": "0.9.0",
+    "dice-ml": "0.12",
+    "ledidi": "2.2.0",
+    "tangermeme": "1.6.0",
+    "memelite": "0.5.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "numba": "0.68.1",
+    "llvmlite": "0.50.0"
+  },
+  "sha256": {
+    "565RegExplain_E1.ipynb": "318ff27baa4d23610c5900e563594f7c944e92e531e61e82c74e5767e619d338",
+    "565RegExplain_E2.ipynb": "f408bff8e576fe27e3b6c843b7d1c0eae53813c7c546320c0bb21cc14cec88fe",
+    "565RegExplain_E3.ipynb": "e864ee3cec36f0692934484f4f6900c30a9b18094c0cba96436698983add0abc",
+    "e1_results/tier0_seed565/model.pt": "fed34adb3a49847d05570d57a1310f6f9f9baf4c3d687e590f0a1187cc367d91",
+    "e1_results/tier0_seed566/model.pt": "9e16f94f03e6e654c61200ccd7d7ca8e76bbf779561d8abc8f94b0e31621a9a8",
+    "e1_results/tier0_seed565/data.npz": "4511d23c3ea55786183a534ccea1b80a2f6dbcd5bcfeaec5c98c16a1dfb3927c",
+    "e3_results/queries_tier0.csv": "e6b98190af9f9ee5c14a156aa326c79efde3a0ba475ee3cda4607e034c9794aa",
+    "e3_results/counterfactuals_tier0.csv": "e9714b365e59d4654c7b9443c73e753f412300aadb6da11ddd4125bc16c5f9fa"
+  }
+}
