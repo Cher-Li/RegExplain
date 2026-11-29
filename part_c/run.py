@@ -223,7 +223,7 @@ def search(task):
             STATE["dice"] = build_dice(cnn, d["X_train"][:2000], d["y_train"][:2000])
             STATE["dice"]["gen"].do_random_init = MethodType(bounded_random_init, STATE["dice"]["gen"])
         exp = STATE["dice"]["grad" if method == "gradient" else "gen"]
-        # E4 measures whether a query can flip, not E3's diverse-set yield.
+        # E4 only needs to check whether the query can flip.
         args = dict(total_CFs=1, desired_class=1, features_to_vary=[cols[p] for p in positions])
         if method == "gradient":
             args.update(min_iter=100, max_iter=500)
@@ -296,8 +296,8 @@ def ledidi_task(task):
     frozen = torch.ones(101, dtype=torch.bool)
     frozen[WIN] = False
     start = time.perf_counter()
-    # Predeclared parameters, no test-motif or transfer-model feedback in the search.
-    # Each independent restart returns one candidate; no rejection sampling for validity.
+    # Keep the settings fixed; use motif and transfer scores only for evaluation.
+    # Keep one candidate per restart, even if it is invalid or repeated.
     result = ledidi(nn.Sequential(cnn, nn.Sigmoid()), x, torch.tensor([[1.0]]),
                     device="cpu", n_repeats=1, batch_size=8, max_iter=1000,
                     early_stopping_iter=100, l=.01, lr=1., input_mask=frozen,
