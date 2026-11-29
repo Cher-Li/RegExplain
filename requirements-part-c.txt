@@ -1,0 +1,16 @@
+# Tested Part C environment; keeps the original A/B requirements.txt unchanged.
+torch==2.14.1
+captum==0.9.0
+dice-ml==0.12
+ledidi==2.2.0
+tangermeme==1.6.0
+memelite==0.5.0
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+numba==0.68.1
+llvmlite==0.50.0
+pyfaidx==0.9.3
+logomaker==0.8.7
