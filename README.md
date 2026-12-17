@@ -107,3 +107,4 @@ ones used in the report are cached in `e3_results/raw_*.json`.
 
 Cher Li: revised E2 and completed E3.
 Jiaduo Xing: Part C, i.e. E4 and the Ledidi extension.
+Yifei Wu: E1 and E2
